@@ -7,7 +7,7 @@
 
 ## 📋 Description du projet
 
-Ce projet est une application de gestion de réservations de salles实现的 avec Java, JPA et Hibernate. Il permet de gérer les réservations de salles de réunion avec des fonctionnalités avancées de recherche et de pagination.
+Ce projet est une application de gestion de réservations de salles avec Java, JPA et Hibernate. Il permet de gérer les réservations de salles de réunion avec des fonctionnalités avancées de recherche et de pagination.
 
 ## 🎯 Objectifs du TP
 
